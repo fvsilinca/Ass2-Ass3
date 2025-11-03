@@ -1,0 +1,88 @@
+Stack contains >> (model.type.IntType@5197848c a; (model.type.IntType@41cf53f9 b; (a=2+3*5; (b=a+1; print(b)))))
+
+Dictionary contains >> 
+List contains >> 
+File Table:
+
+
+Stack contains >> (model.type.IntType@41cf53f9 b; (a=2+3*5; (b=a+1; print(b))))
+model.type.IntType@5197848c a
+
+Dictionary contains >> 
+List contains >> 
+File Table:
+
+
+Stack contains >> (model.type.IntType@41cf53f9 b; (a=2+3*5; (b=a+1; print(b))))
+
+Dictionary contains >> a->0
+
+List contains >> 
+File Table:
+
+
+Stack contains >> (a=2+3*5; (b=a+1; print(b)))
+model.type.IntType@41cf53f9 b
+
+Dictionary contains >> a->0
+
+List contains >> 
+File Table:
+
+
+Stack contains >> (a=2+3*5; (b=a+1; print(b)))
+
+Dictionary contains >> a->0
+b->0
+
+List contains >> 
+File Table:
+
+
+Stack contains >> (b=a+1; print(b))
+a=2+3*5
+
+Dictionary contains >> a->0
+b->0
+
+List contains >> 
+File Table:
+
+
+Stack contains >> (b=a+1; print(b))
+
+Dictionary contains >> a->17
+b->0
+
+List contains >> 
+File Table:
+
+
+Stack contains >> print(b)
+b=a+1
+
+Dictionary contains >> a->17
+b->0
+
+List contains >> 
+File Table:
+
+
+Stack contains >> print(b)
+
+Dictionary contains >> a->17
+b->18
+
+List contains >> 
+File Table:
+
+
+Stack contains >> 
+Dictionary contains >> a->17
+b->18
+
+List contains >> 18
+
+File Table:
+
+
